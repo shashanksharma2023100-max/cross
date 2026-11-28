@@ -1,0 +1,12 @@
+{
+  "name": "crossxkiller-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CrossxKiller thumbnail artist portfolio with live Discord presence",
+  "scripts": {
+    "start": "node server/presence-server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
